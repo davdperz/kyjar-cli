@@ -27,10 +27,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Davidpa2005/kyjar-cli.git"
+    "url": "git+https://github.com/davdperz/kyjar-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/Davidpa2005/kyjar-cli/issues"
+    "url": "https://github.com/davdperz/kyjar-cli/issues"
   },
-  "homepage": "https://github.com/Davidpa2005/kyjar-cli#readme"
+  "homepage": "https://github.com/davdperz/kyjar-cli#readme"
 }
