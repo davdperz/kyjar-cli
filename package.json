@@ -1,0 +1,36 @@
+{
+  "name": "kyjar-cli",
+  "version": "0.5.0",
+  "description": "Local development environment diagnostics and dependency audits",
+  "type": "module",
+  "bin": {
+    "kyjar": "./bin/kyjar.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "semver": "7.8.6"
+  },
+  "bundleDependencies": [
+    "semver"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Davidpa2005/kyjar-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Davidpa2005/kyjar-cli/issues"
+  },
+  "homepage": "https://github.com/Davidpa2005/kyjar-cli#readme"
+}
