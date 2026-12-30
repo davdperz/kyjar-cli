@@ -8,7 +8,7 @@ Runs locally by default. No account or KYJAR server is required. The optional se
 
 Requires Node.js 20 or newer. Python 3.11+ is required for Python dependency checks. Docker and package managers are optional, depending on your project.
 
-Download `kyjar-cli-0.5.0.tgz` from [GitHub Releases](https://github.com/Davidpa2005/kyjar-cli/releases), then run:
+Download `kyjar-cli-0.5.0.tgz` from [GitHub Releases](https://github.com/davdperz/kyjar-cli/releases), then run:
 
 ```sh
 npm install -g ./kyjar-cli-0.5.0.tgz
@@ -21,7 +21,7 @@ The archive includes its runtime dependency, so installation from the archive do
 ### Build from source
 
 ```sh
-git clone https://github.com/Davidpa2005/kyjar-cli.git
+git clone https://github.com/davdperz/kyjar-cli.git
 cd kyjar-cli
 npm ci
 npm test
